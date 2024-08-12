@@ -70,7 +70,11 @@ Welcome to the 7376221CS120_22AM0XG wiki!
   
 ![image](https://github.com/user-attachments/assets/27624ca7-1474-4b0b-a8b7-9802cffcc490)
 
-18. 
+18. Creating flask application to display name :
+
+![image](https://github.com/user-attachments/assets/33a66791-4ffa-41f4-8cd1-056a56c275b0)
+
+
 
 
 
