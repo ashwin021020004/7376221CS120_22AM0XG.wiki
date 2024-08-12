@@ -18,7 +18,16 @@ Welcome to the 7376221CS120_22AM0XG wiki!
  
    ![image](https://github.com/user-attachments/assets/10a9f3a9-af26-4c94-9429-1d5492fa01d0)
 
+6. command - **docker login**:
+  
+   ![image](https://github.com/user-attachments/assets/ceb21e51-b118-4f73-94b6-44f025167f75)
 
+7. command - **docker logout**:
+  
+![image](https://github.com/user-attachments/assets/116c9dd4-e4f1-4651-92fb-aa58cc495e16)
+
+
+  
 
   
   
