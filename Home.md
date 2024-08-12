@@ -36,6 +36,19 @@ Welcome to the 7376221CS120_22AM0XG wiki!
 
    ![image](https://github.com/user-attachments/assets/50ddf042-5ed6-4f42-aba7-95c4c8ce2764)
 
+10. command - docker images :
+    
+![image](https://github.com/user-attachments/assets/dc938d03-17f2-4d45-bb82-09139bed8c18)
+
+11. command - docker ps:
+ 
+![image](https://github.com/user-attachments/assets/879af55b-e619-46f0-91bb-ca6b2e98f69b)
+
+12. command - docker ps -a :
+ 
+![image](https://github.com/user-attachments/assets/e807dfc1-767a-4289-a5a6-b518b3384ee4)
+
+
 
 
 
