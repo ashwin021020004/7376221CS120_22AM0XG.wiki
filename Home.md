@@ -72,7 +72,14 @@ Welcome to the 7376221CS120_22AM0XG wiki!
 
 18. Creating flask application to display name :
 
-![image](https://github.com/user-attachments/assets/33a66791-4ffa-41f4-8cd1-056a56c275b0)
+![image](https://github.com/user-attachments/assets/4b7978cc-d35f-47d4-8e04-677b5d327219)
+
+![image](https://github.com/user-attachments/assets/ff2c6745-982b-49a7-8d00-6d0967c59f24)
+
+code for flask application :
+
+ 
+![image](https://github.com/user-attachments/assets/c150da40-5ec1-4dd0-8c92-b7eb339483c9)
 
 
 
