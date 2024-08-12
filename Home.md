@@ -52,7 +52,27 @@ Welcome to the 7376221CS120_22AM0XG wiki!
 
 ![image](https://github.com/user-attachments/assets/e45849c2-e3e6-4f5a-af36-2c431656038e)
 
-14. 
+14. command - # **docker pull nginx**:
+
+ 
+![image](https://github.com/user-attachments/assets/168ada48-8a28-4498-b395-f0b08b003987)
+
+15. command - # **docker run -itd nginx** :
+
+![image](https://github.com/user-attachments/assets/684d8cbf-6317-4b81-98d3-d17f6cad19bf)
+
+16. command -**#  docker stop 1cb74466e5a009482b2645a4982f5f0c21ca2f03e65a38e7b7ffdfe4182d16ea**:
+
+ ![image](https://github.com/user-attachments/assets/bcac573b-30af-4170-869f-0b13298bb6f1)
+
+17. command - # **docker restart 1cb74466e5a009482b2645a4982f5f0c21ca2f03e65a38e7b7ffdfe4182d16ea**:
+
+  
+![image](https://github.com/user-attachments/assets/27624ca7-1474-4b0b-a8b7-9802cffcc490)
+
+18. 
+
+
 
 
 
