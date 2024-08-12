@@ -49,8 +49,10 @@ Welcome to the 7376221CS120_22AM0XG wiki!
 ![image](https://github.com/user-attachments/assets/e807dfc1-767a-4289-a5a6-b518b3384ee4)
 
 13. command - # **docker rmi docker/welcome-to-doctor**:
+
 ![image](https://github.com/user-attachments/assets/e45849c2-e3e6-4f5a-af36-2c431656038e)
 
+14. 
 
 
 
