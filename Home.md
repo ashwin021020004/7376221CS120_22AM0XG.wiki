@@ -9,7 +9,19 @@ Welcome to the 7376221CS120_22AM0XG wiki!
 3. I executed the command **docker version** to check installations are complete and screenshot is added here:
     
     ![image](https://github.com/user-attachments/assets/90b20122-14b1-4182-b489-8d6a61d169fb)
-4. 
+
+4. Command - **docker info** :
+
+   ![image](https://github.com/user-attachments/assets/c2fdda56-410f-45e3-9f2e-0e1492dd8663)
+
+5. command - **docker --help**:
+ 
+   ![image](https://github.com/user-attachments/assets/10a9f3a9-af26-4c94-9429-1d5492fa01d0)
+
+
+
+  
+  
 
 
 
