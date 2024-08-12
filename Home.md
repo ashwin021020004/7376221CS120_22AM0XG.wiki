@@ -34,8 +34,7 @@ Welcome to the 7376221CS120_22AM0XG wiki!
 
 9.  command  - # **docker pull nginx**:
 
-    
-![image](https://github.com/user-attachments/assets/22b2ff33-5854-4ec9-a2af-0e5920f60f89)
+   ![image](https://github.com/user-attachments/assets/50ddf042-5ed6-4f42-aba7-95c4c8ce2764)
 
 
 
