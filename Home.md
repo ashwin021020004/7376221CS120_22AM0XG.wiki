@@ -120,6 +120,13 @@ code for flask application :
 
 ![image](https://github.com/user-attachments/assets/b2bc4827-91f5-4179-9e82-b5fef8266600)
 
+28. command - # **docker kill 4c05fa55ccd5** :
+
+ ![image](https://github.com/user-attachments/assets/c226ca9a-d9be-46f0-86ab-4e6d5d356069)
+
+
+
+
 
 
 
