@@ -92,6 +92,20 @@ code for flask application :
 
 ![image](https://github.com/user-attachments/assets/733d1256-f165-410a-9bfd-be4b65d7aded)
 
+21. command - docker pull sarveshsekar11/flask-hi:
+
+![image](https://github.com/user-attachments/assets/d6c13cdb-d1a1-4481-86fa-d307258263a6)
+
+22. command - docker save -0 nginx.tar nginx:
+
+![image](https://github.com/user-attachments/assets/320dea10-0790-4d22-b19f-cda0c07f3707)
+
+23. command - docker load -i nginx:
+
+![image](https://github.com/user-attachments/assets/3d907c19-7ecd-4fe9-8dab-655867d19a4a)
+
+
+
 
 
 
