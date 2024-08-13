@@ -90,8 +90,7 @@ code for flask application :
 
 20. command - docker inspect ashwinnn/flask-check :
 
-![image](https://github.com/user-attachments/assets/c53d57c2-422e-4410-bf04-f8a11c71cebd)
-
+![image](https://github.com/user-attachments/assets/733d1256-f165-410a-9bfd-be4b65d7aded)
 
 
 
