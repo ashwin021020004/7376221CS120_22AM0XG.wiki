@@ -88,6 +88,11 @@ code for flask application :
 
 ![image](https://github.com/user-attachments/assets/aa73dd1e-158f-49ce-8822-c2280f04940a)
 
+20. command - docker inspect ashwinnn/flask-check :
+
+![image](https://github.com/user-attachments/assets/c53d57c2-422e-4410-bf04-f8a11c71cebd)
+
+
 
 
 
