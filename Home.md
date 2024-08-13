@@ -88,21 +88,34 @@ code for flask application :
 
 ![image](https://github.com/user-attachments/assets/aa73dd1e-158f-49ce-8822-c2280f04940a)
 
-20. command - docker inspect ashwinnn/flask-check :
+20. command - # **docker inspect ashwinnn/flask-check** :
 
 ![image](https://github.com/user-attachments/assets/733d1256-f165-410a-9bfd-be4b65d7aded)
 
-21. command - docker pull sarveshsekar11/flask-hi:
+21. command - # **docker pull sarveshsekar11/flask-hi**:
 
 ![image](https://github.com/user-attachments/assets/d6c13cdb-d1a1-4481-86fa-d307258263a6)
 
-22. command - docker save -0 nginx.tar nginx:
+22. command - # **docker save -0 nginx.tar nginx**:
 
 ![image](https://github.com/user-attachments/assets/320dea10-0790-4d22-b19f-cda0c07f3707)
 
-23. command - docker load -i nginx:
+23. command - # **docker load -i nginx**:
 
 ![image](https://github.com/user-attachments/assets/3d907c19-7ecd-4fe9-8dab-655867d19a4a)
+
+24. command - # **docker exec -it 846e31555543 /bin/bash** :
+
+![image](https://github.com/user-attachments/assets/fb3462ea-a6d3-4c0e-8cd9-8e7344f2849c)
+
+25. command - # **docker history sarveshsekar11/flask-hi** :
+
+![image](https://github.com/user-attachments/assets/2b67bb97-e0d0-4231-b82e-5dbc7d9d711c)
+
+26. commaand - # **docker rename laughing_albattani  ashwin** :
+
+ ![image](https://github.com/user-attachments/assets/af8563dc-6034-4652-b99c-14244f9f5f2f)
+
 
 
 
