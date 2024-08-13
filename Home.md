@@ -124,6 +124,11 @@ code for flask application :
 
  ![image](https://github.com/user-attachments/assets/c226ca9a-d9be-46f0-86ab-4e6d5d356069)
 
+29. command - # **docker-compose --version** :
+
+ ![image](https://github.com/user-attachments/assets/2c536145-81be-4377-aae4-93837e381be6)
+
+
 
 
 
