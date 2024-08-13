@@ -128,6 +128,15 @@ code for flask application :
 
  ![image](https://github.com/user-attachments/assets/2c536145-81be-4377-aae4-93837e381be6)
 
+30. build the mlmodel and dockerized it :
+
+![image](https://github.com/user-attachments/assets/de88ec6d-bf08-43bf-a711-88a95bcb1ea0)
+
+image added in docker hub:
+
+![image](https://github.com/user-attachments/assets/73c072f5-249b-4126-9080-1c6cac50eb20)
+
+
 
 
 
