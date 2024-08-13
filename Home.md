@@ -81,7 +81,7 @@ code for flask application :
  
 ![image](https://github.com/user-attachments/assets/c150da40-5ec1-4dd0-8c92-b7eb339483c9)
 
-19. create a flask aplplication in docker - docker pull ashwinnn/flask-hi:
+19. create a flask aplplication in docker - # **docker pull ashwinnn/flask-hi**:
 
 ![image](https://github.com/user-attachments/assets/f0ee8906-7643-4720-b540-411dc548bb6a)
 
